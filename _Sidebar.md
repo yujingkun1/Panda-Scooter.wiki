@@ -12,7 +12,9 @@
 * **Sprint 2**
   * [Sprint 2 Planning](Sprint-2-Planning)
   * [Sprint 2 Review](Sprint-2-Review)
-
+* **Sprint 3**
+  * [Sprint 3 Planning](Sprint-3-Planning)
+  * [Sprint 3 Review](Sprint-3-Review)
 ### 📐 System Design
 * [System Architecture](System-Architecture)
 * [Database Schema (ERD)](Database-Schema)
