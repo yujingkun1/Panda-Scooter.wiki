@@ -19,6 +19,7 @@
 * [System Architecture](System-Architecture)
 * [Database Schema (ERD)](Database-Schema)
 * [UML Diagrams](UML-Diagrams)
+* [Wireframes](Wireframes)
 
 ### 🔌 Development
 * [API Documentation](API-Documentation)
