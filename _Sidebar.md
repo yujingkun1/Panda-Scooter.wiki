@@ -10,6 +10,7 @@
   * [Sprint 1 Review](Sprint-1-Review)
   * [Sprint 1 conference 1 record](First-Conference)
   * [Sprint 1 conference 2 record](Second-conference)
+  * [Sprint 1 conference 3 record](Third-conference)
 * **Sprint 2**
   * [Sprint 2 Planning](Sprint-2-Planning)
   * [Sprint 2 Review](Sprint-2-Review)
