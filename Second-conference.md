@@ -1,111 +1,68 @@
-# Meeting Notes: Sprint 1 Progress Review & Initial Design
+# Sprint 1 Conference 2 Record
 
-**Date:** Feb 26, 2025  
-**Scope:** Sprint 1  
-**Type:** Review Meeting  
-**Attendance:** Full Attendance (5/5)
+**Date:** 21 February 2025  
+**Time:** 19:00–20:15  
+**Location:** Online / Team discussion group  
+**Attendees:** All team members
 
-- **Liheng** (Product Owner)
-- **Jingkun** (Scrum Master)
-- **Kecen** (Backend / QA)
-- **Chenhao** (Backend Lead)
-- **Zhicheng** (Frontend Lead)
+## Meeting Objective
+To review the documents and design materials prepared by each member, analyse the requirements in more detail, identify inconsistencies, and improve the quality of Sprint 1 outputs.
 
----
+## Main Discussion Points
 
-## 1. Meeting Objective
+### 1. Reviewing individual outputs
+Each member presented the work they had completed since the first meeting.
 
-This meeting was held to review the progress of Sprint 1 and consolidate the initial design artifacts for the Electric Scooter Sharing System.  
-The team focused on requirement clarification, API documentation drafting, UML-based system analysis, and wireframe preparation.
+The team reviewed:
+- sprint planning and wiki structure
+- requirement-related notes
+- UML diagrams
+- ER and class design ideas
+- wireframe drafts
+- early API draft content
 
----
+### 2. Analysing and refining requirements
+During the review, the team found that some requirements still needed clearer interpretation.
 
-## 2. Sprint 1 Progress Summary
+The discussion focused on:
+- how to group functions for customers, managers, and administrators
+- how to describe booking, cancellation, and payment more clearly
+- how to keep the wireframes consistent with the requirement analysis
+- how detailed the API document should be at this stage
+- how to ensure the diagrams reflected the actual system logic
 
-At this stage, the team has completed the major analysis and design tasks planned in the Sprint 1 kick-off meeting.
+### 3. Correcting issues and inconsistencies
+The team identified several issues:
+- some functions were described too broadly and needed more precise wording
+- some diagram elements did not fully match the user roles
+- some interface ideas were missing links to specific system functions
+- some parts of the planned API were not yet aligned with the wireframes and requirements
 
-### 2.1 Requirements Analysis
-- The team further refined the requirements for the three main roles:
-  - **End Users (Customers)**
-  - **Operational Managers**
-  - **Administrators**
-- Core business flows were clarified, including:
-  - user registration and login
-  - scooter discovery on map
-  - scooter rental and return
-  - payment process
-  - fault reporting
-  - monthly subscription/package purchase
-  - operation-side maintenance and remote unlock
-  - admin-side pricing and zone management
+The team discussed these issues and agreed on a more unified interpretation of the system requirements.
 
-### 2.2 API Documentation
-- Initial API documentation has been drafted for the main system modules.
-- The current API design mainly covers:
-  - user-side functions
-  - dispatcher / operator-side functions
-- The team agreed that the API structure is suitable for supporting future frontend-backend integration.
+### 4. Unifying document standards
+To improve consistency, the team agreed to use more consistent naming, structure, and terminology across all Sprint 1 documents.
 
-### 2.3 UML and System Analysis Artifacts
-- The first version of the main design diagrams has been prepared, including:
-  - Use Case Diagram
-  - Activity Diagram
-  - Deployment Diagram
-  - Class Diagram
-  - ER Diagram
-- These diagrams helped the team better understand role interactions, backend structure, and database relationships.
+This included:
+- using the same user role definitions throughout the documents
+- keeping the naming of functions consistent between requirements, wireframes, and API design
+- ensuring each document clearly supports the same system scope
 
-### 2.4 Wireframes
-- Initial wireframes for the user-side mobile interface were completed.
-- The wireframes currently illustrate the basic UI flow and page structure for key features such as:
-  - login/register
-  - scooter map display
-  - rental process
-  - payment-related pages
-  - fault reporting / personal usage views
+### 5. Planning revision work
+After the discussion, members agreed to revise their own work according to the feedback received.
+The team also decided that the third meeting would focus on confirming the final Sprint 1 outputs and combining them into a coherent design basis for prototype development.
 
----
+## Decisions Made
+- The requirement analysis needed to be refined and made more specific.
+- All design documents should follow a consistent terminology and system structure.
+- Each member would revise their assigned part after the meeting.
+- The final version of requirements, wireframes, and API documents would be confirmed in the third meeting.
 
-## 3. Discussion Highlights
+## Action Items
+- Revise UML diagrams based on team feedback.
+- Improve requirement descriptions and role definitions.
+- Update wireframes to better reflect agreed system functions.
+- Refine API draft content to align with the revised requirements.
 
-### 3.1 Consistency Between Requirements and Design
-The team reviewed whether the design artifacts align with the original project scope.  
-It was agreed that the current wireframes, UML diagrams, and API drafts are generally consistent with the requirements defined in the first conference.
-
-### 3.2 Priority of Sprint 1 Deliverables
-The team confirmed that Sprint 1 should mainly focus on **analysis and design**, rather than large-scale implementation.  
-The deliverables of this sprint are therefore centered on documentation and initial system modeling.
-
-### 3.3 Preparation for Next Sprint
-The team discussed using the current outputs as the foundation for Sprint 2 implementation.  
-In the next sprint, the project should gradually move from documentation to actual module development and frontend-backend integration.
-
----
-
-## 4. Individual Contributions Reviewed
-
-| Member | Role | Progress / Contribution |
-| :--- | :--- | :--- |
-| **Jingkun** | Scrum Master | Organized wiki content, maintained documentation structure, coordinated Sprint 1 progress, and reviewed backlog items. |
-| **Liheng** | Product Owner | Helped refine user requirements and participated in wireframe design and UI flow discussion. |
-| **Zhicheng** | Frontend Lead | Contributed to user-side wireframes and prepared for UniApp-based frontend implementation. |
-| **Chenhao** | Backend Lead | Designed the class diagram and ER diagram, and helped define backend module structure. |
-| **Kecen** | Backend / QA | Worked on use case, activity, and deployment diagrams, and contributed to system-level analysis. |
-
----
-
-## 5. Decisions Made
-
-- Sprint 1 is considered mainly a **planning and initial design sprint**.
-- The current API drafts, UML diagrams, and wireframes will be retained as baseline design documents.
-- The team will begin Sprint 2 with implementation-oriented tasks based on the current analysis results.
-- Any unclear details in requirements or APIs should be refined continuously during development.
-
----
-
-## 6. Action Items
-
-- **All members:** Review the current Sprint 1 deliverables and ensure they are uploaded to the wiki in an organized format.
-- **Frontend team:** Prepare to implement the core user flows in UniApp.
-- **Backend team:** Refine API definitions and confirm data model details before coding.
-- **Scrum Master:** Update sprint records and ensure the documentation remains synchronized with development progress.
+## Outcome
+This meeting helped the team move from initial individual work to a shared and more consistent understanding of the system requirements.
