@@ -1,6 +1,6 @@
 # Sprint 2 Conference 1 Record
 
-Date: 7 March 2025  
+Date: 14 March 2025  
 Time: 19:00–20:00  
 Location: Online / Team discussion group  
 Attendees: All team members  
