@@ -20,6 +20,7 @@
   * [Sprint 2 conference 2 record](Second-conference2)
   * [Sprint 2 conference 3 record](Third-conference2)
 * **Sprint 3**
+  * [Sprint 3 Backlog](Sprint-3-Backlog)
   * [Sprint 3 Planning](Sprint-3-Planning)
   * [Sprint 3 Review](Sprint-3-Review)
 ### 📐 System Design
