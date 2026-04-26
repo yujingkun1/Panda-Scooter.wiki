@@ -22,6 +22,9 @@
 * **Sprint 3**
   * [Sprint 3 Backlog](Sprint-3-Backlog)
   * [Sprint 3 Planning](Sprint-3-Planning)
+  * [Sprint 3 conference 1 record](First-Conference3)
+  * [Sprint 3 conference 2 record](Second-conference3)
+  * [Sprint 3 conference 3 record](Third-conference3)
   * [Sprint 3 Review](Sprint-3-Review)
 ### 📐 System Design
 * [System Architecture](System-Architecture)
