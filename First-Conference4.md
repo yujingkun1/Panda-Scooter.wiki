@@ -6,27 +6,27 @@
 |------|---------|
 | Meeting Title | Sprint 4 Conference 1 |
 | Sprint | Sprint 4 |
-| Date | [Fill in date] |
-| Time | [Fill in time] |
-| Location | [Fill in location / online meeting platform] |
+| Date | 29 April 2026 |
+| Time | 20:00–20:50 |
+| Location | Online Meeting |
 | Chair | Jingkun Yu |
-| Recorder | [Fill in recorder] |
+| Recorder | Jingkun Yu |
 
 ## Attendance
 
 | Name | Role | Attendance |
 |------|------|------------|
-| Liheng | Product Owner | Present |
-| Jingkun | Scrum Master | Present |
-| Chenhao | Backend Lead | Present |
-| Kecen | Backend / QA | Present |
-| Zhicheng | Frontend Lead | Present |
+| Liheng Jin | Product Owner | Present |
+| Jingkun Yu | Scrum Master / Documentation | Present |
+| Chenhao Liu | Backend Developer | Present |
+| Kecen Li | Backend / Testing | Present |
+| Zhicheng Zhang | Frontend Developer | Present |
 
 ---
 
 ## Meeting Objectives
 
-The main purpose of this meeting was to start Sprint 4, confirm the final development goals, and allocate remaining tasks before the final project delivery.
+The main purpose of this meeting was to start Sprint 4, confirm the final development goals, and allocate the remaining tasks before the final project delivery.
 
 ## Discussion Summary
 
@@ -46,11 +46,11 @@ The team decided that the goal of Sprint 4 is:
 
 | Member | Main Responsibility |
 |--------|---------------------|
-| Liheng | Review product flow, check UI consistency, and prepare demonstration script |
-| Jingkun | Complete Sprint 4 Wiki pages, meeting records, review notes, and GitHub issue tracking |
-| Chenhao | Fix backend API issues, improve data validation, and support deployment testing |
-| Kecen | Conduct system testing, collect screenshots, and document test evidence |
-| Zhicheng | Polish frontend pages, fix UI bugs, and connect final backend APIs |
+| Liheng Jin | Review product flow, check UI consistency, and prepare the final demonstration script |
+| Jingkun Yu | Complete Sprint 4 Wiki pages, meeting records, review notes, and GitHub issue tracking |
+| Chenhao Liu | Fix backend API issues, improve data validation, and support deployment testing |
+| Kecen Li | Conduct system testing, collect screenshots, and document test evidence |
+| Zhicheng Zhang | Polish frontend pages, fix UI bugs, and connect final backend APIs |
 
 ### 4. Sprint 4 Backlog Discussion
 
@@ -62,7 +62,7 @@ The team agreed to include the following types of tasks in Sprint 4:
 - Deployment preparation
 - Final testing and evidence collection
 - Final Wiki documentation and review materials
-- Final presentation/demo preparation
+- Final presentation and demo preparation
 
 ## Decisions Made
 
@@ -70,16 +70,17 @@ The team agreed to include the following types of tasks in Sprint 4:
 - Each member should update their GitHub issue progress regularly.
 - Testing evidence should include screenshots, test descriptions, and clear expected/actual results.
 - The final demo should cover the complete user flow and dispatcher flow.
+- The team will avoid adding new functions unless they are necessary for the final demonstration.
 
 ## Action Items
 
 | Task | Owner | Deadline | Status |
 |------|-------|----------|--------|
-| Create Sprint 4 GitHub issues | Jingkun | [Fill in date] | To Do |
-| Check frontend pages for UI inconsistency | Zhicheng | [Fill in date] | To Do |
-| Review backend API stability | Chenhao | [Fill in date] | To Do |
-| Prepare testing checklist | Kecen | [Fill in date] | To Do |
-| Prepare final product demo flow | Liheng | [Fill in date] | To Do |
+| Create Sprint 4 GitHub issues | Jingkun Yu | 30 April 2026 | Completed |
+| Check frontend pages for UI inconsistency | Zhicheng Zhang | 2 May 2026 | In Progress |
+| Review backend API stability | Chenhao Liu | 2 May 2026 | In Progress |
+| Prepare testing checklist | Kecen Li | 1 May 2026 | In Progress |
+| Prepare final product demo flow | Liheng Jin | 3 May 2026 | To Do |
 
 ## Next Meeting Plan
 
