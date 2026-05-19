@@ -42,5 +42,3 @@
 ### 🔌 Development
 * [API Documentation for user](API-Documentation-user)
 * [API Documentation for dispatcher](API-Documentation-dispatcher)
-* [Deployment Guide](Deployment-Guide)
-* [Testing Strategy](Testing-Strategy)
