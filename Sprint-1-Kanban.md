@@ -1,16 +1,18 @@
-# Sprint 2 Kanban Board
+# Sprint 1 Kanban Board
 
-**Sprint:** Sprint 2  
-**Sprint Theme:** MVP implementation for authentication, map-based scooter usage, backend API, database integration and first runnable frontend modules.  
-**Main Focus:** Convert Sprint 1 requirements and design artefacts into working software.
+**Sprint:** Sprint 1  
+**Period:** 23 Jan 2025 - 28 Jan 2025  
+**Sprint Theme:** Project scope definition, system analysis, architecture design, initial repository and wiki setup.  
+**Scrum Master:** Jingkun  
+**Product Owner:** Liheng
 
 ---
 
 ## Sprint Goal
 
-The goal of Sprint 2 is to build the first usable MVP of Panda Scooter. Based on the Sprint 1 requirement analysis, Sprint 2 focuses on implementing the core technical foundation: backend service structure, database integration, authentication, rider-side map/rental workflow, dispatcher-side operational view, and initial administrator management pages.
+The goal of Sprint 1 is to establish the foundation of the Panda Scooter project. The team focuses on clarifying the product scope, identifying user roles, defining core requirements, preparing system design artefacts, and setting up the initial development/documentation environment.
 
-By the end of this sprint, the team should have a runnable system skeleton across backend, rider app, dispatcher app and admin dashboard, with the key end-to-end flow partially or fully demonstrable.
+The deliverable of this sprint is not a complete runnable product, but a validated project foundation that allows the team to start implementation in Sprint 2 with clear requirements, architecture, responsibilities, and development direction.
 
 ---
 
@@ -18,11 +20,11 @@ By the end of this sprint, the team should have a runnable system skeleton acros
 
 | Status | Number of Items | Description |
 |---|---:|---|
-| Backlog | 4 | Non-MVP or enhancement tasks postponed to Sprint 3. |
-| To Do | 2 | Remaining documentation and refinement tasks. |
-| In Progress | 4 | Features under implementation or integration. |
-| Review / Verification | 5 | Implemented modules requiring testing, code review or UI validation. |
-| Done | 10 | Core setup and initial MVP features completed. |
+| Backlog | 3 | Items identified but not selected for Sprint 1 implementation. |
+| To Do | 0 | Sprint 1 tasks have been assigned and completed or moved forward. |
+| In Progress | 0 | No remaining active Sprint 1 implementation task at sprint close. |
+| Review / Verification | 2 | Items requiring team confirmation or minor refinement. |
+| Done | 12 | Main Sprint 1 planning, design and setup tasks completed. |
 
 ---
 
@@ -30,10 +32,9 @@ By the end of this sprint, the team should have a runnable system skeleton acros
 
 | ID | Item | Owner | Priority | Notes |
 |---|---|---|---|---|
-| S2-B01 | Advanced dashboard analytics and data visualisation | Chenhao | Medium | Can be improved after basic admin CRUD and data collection are stable. |
-| S2-B02 | Monthly subscription package purchase workflow | Liheng / Zhicheng | Medium | Requires stable payment/rental foundation first. |
-| S2-B03 | Detailed ride history statistics and personal reports | Zhicheng | Medium | Depends on completed ride record persistence. |
-| S2-B04 | Full deployment optimisation with Nginx/MQTT production configuration | Jingkun | Medium | Basic deployment notes can be kept, but full deployment can be completed later. |
+| S1-B01 | Implement complete rental transaction workflow | Zhicheng / Chenhao | High | Moved to Sprint 2 because Sprint 1 focuses on requirement and design. |
+| S1-B02 | Implement administrator dashboard statistics | Chenhao / Liheng | Medium | Requires backend data model and frontend dashboard structure first. |
+| S1-B03 | Implement monthly subscription package purchase | Liheng / Zhicheng | Medium | Kept as a later feature after the basic ride flow is stable. |
 
 ---
 
@@ -41,31 +42,24 @@ By the end of this sprint, the team should have a runnable system skeleton acros
 
 | ID | Item | Owner | Priority | Acceptance Criteria |
 |---|---|---|---|---|
-| S2-T01 | Update API documentation according to implemented backend endpoints | Jingkun / Chenhao | High | API document includes authentication, scooter, parking, ride and admin-related endpoints. |
-| S2-T02 | Prepare Sprint 2 review evidence | Jingkun | Medium | Screenshots, commits and demo notes are collected for the wiki review page. |
+| - | No remaining Sprint 1 task | - | - | Sprint 1 selected tasks have either been completed or moved to later sprints. |
 
 ---
 
 ## In Progress
 
-| ID | Item | Owner | Priority | Current Progress / Acceptance Criteria |
+| ID | Item | Owner | Priority | Current Progress |
 |---|---|---|---|---|
-| S2-P01 | Implement rider-side rent and return workflow | Zhicheng | High | User can select a scooter, start a ride, view riding state and return the scooter. |
-| S2-P02 | Implement dispatcher-side faulty vehicle and operational map workflow | Kecen | High | Dispatcher can view abnormal/faulty scooters and perform operational actions. |
-| S2-P03 | Implement admin-side parking point and zone management | Chenhao | High | Admin can create, edit, delete and view parking points/zones on the map. |
-| S2-P04 | Integrate frontend apps with backend API | Jingkun / All | High | User, dispatcher and admin apps communicate with the Spring Boot backend instead of mock data only. |
+| - | No active Sprint 1 task | - | - | Sprint 1 is treated as a completed planning/design sprint. |
 
 ---
 
 ## Review / Verification
 
-| ID | Item | Owner | Priority | Verification Method |
+| ID | Item | Owner | Priority | Verification Evidence / Next Action |
 |---|---|---|---|---|
-| S2-R01 | Verify user login and registration | Liheng / Jingkun | High | Test normal login, registration, invalid password and token/session handling. |
-| S2-R02 | Verify map display and scooter marker rendering | Zhicheng | High | Test that scooters and parking points are displayed correctly on the map. |
-| S2-R03 | Verify backend database schema and MyBatis persistence | Chenhao | High | Confirm entities, DTO/VO objects and database tables match implemented workflows. |
-| S2-R04 | Verify administrator CRUD pages | Chenhao / Liheng | High | Check parking point, zone, scooter and staff management operations. |
-| S2-R05 | Verify cross-role navigation and page consistency | Jingkun | Medium | Check that rider, dispatcher and admin apps follow the agreed wireframes. |
+| S1-R01 | Confirm consistency between use case, activity, class and ER diagrams | Kecen / Chenhao | High | Team review required to ensure that system behaviour and data model are aligned. |
+| S1-R02 | Confirm UI wireframe flow before implementation | Liheng / Zhicheng | High | Product Owner and frontend team should confirm user, dispatcher and admin journeys. |
 
 ---
 
@@ -73,30 +67,31 @@ By the end of this sprint, the team should have a runnable system skeleton acros
 
 | ID | Item | Owner | Priority | Completion Evidence |
 |---|---|---|---|---|
-| S2-D01 | Create Spring Boot backend module structure | Jingkun / Chenhao | High | Backend organised into common, pojo and server modules. |
-| S2-D02 | Configure Java 17, Spring Boot, MyBatis and MySQL environment | Chenhao | High | Backend can connect to database and run locally. |
-| S2-D03 | Create initial database tables for users, scooters, rides and parking/zone data | Chenhao | High | Core entities required by MVP are represented in the database. |
-| S2-D04 | Implement JWT-based authentication foundation | Jingkun / Chenhao | High | Login-protected APIs can identify current user role. |
-| S2-D05 | Create rider UniApp project skeleton | Zhicheng | High | Rider app includes basic pages for login, map and ride flow. |
-| S2-D06 | Create dispatcher UniApp project skeleton | Kecen | High | Dispatcher app includes basic login and map/operation pages. |
-| S2-D07 | Create admin Vue 3 dashboard skeleton | Liheng / Chenhao | High | Admin dashboard includes layout, routing and initial management pages. |
-| S2-D08 | Configure map service integration | Zhicheng / Liheng | High | Frontend can display map view and location-related layers. |
-| S2-D09 | Implement basic scooter list/query API | Chenhao | High | Backend can return scooter and parking related data to frontend. |
-| S2-D10 | Establish team coding and commit workflow | Jingkun | Medium | Team follows shared repository workflow and keeps commits linked to tasks where possible. |
+| S1-D01 | Define dockless scooter sharing product scope | Liheng | High | Scope defined around free-floating scooter rental within allowed city zones. |
+| S1-D02 | Identify core user roles | Liheng / Jingkun | High | Three roles defined: rider/user, operational manager/dispatcher, administrator. |
+| S1-D03 | Define rider-side functional requirements | Liheng / Zhicheng | High | Login/register, map display, rent scooter, return scooter, payment, fault reporting, usage statistics and monthly subscription identified. |
+| S1-D04 | Define operational manager requirements | Kecen / Chenhao | High | Manager login, faulty vehicle view, remote unlock and operational statistics identified. |
+| S1-D05 | Define administrator requirements | Chenhao / Liheng | High | Pricing management, analytics, subscription package management, zone definition and staff assignment identified. |
+| S1-D06 | Create initial GitHub Wiki structure | Jingkun | High | Wiki navigation and project documentation structure created. |
+| S1-D07 | Prepare initial project backlog and issue management plan | Jingkun | High | GitHub Wiki and Issues selected as project management tools. |
+| S1-D08 | Design use case diagram | Kecen | High | Use case modelling assigned and prepared for system behaviour documentation. |
+| S1-D09 | Design activity diagram | Kecen | Medium | Activity flow modelling assigned for main user/system processes. |
+| S1-D10 | Design deployment diagram | Kecen | Medium | Deployment modelling assigned to describe client-server architecture. |
+| S1-D11 | Design class diagram and ER diagram | Chenhao | High | Backend design artefacts assigned to support later implementation. |
+| S1-D12 | Prepare UniApp project direction and wireframes | Liheng / Zhicheng / Jingkun | High | UniApp selected for cross-platform user and manager apps; wireframe work assigned. |
 
 ---
 
-## Sprint 2 Carry-over Items
+## Sprint 1 Carry-over Items
 
 | Carry-over Item | Reason | Planned Follow-up |
 |---|---|---|
-| Complete payment and subscription workflow | MVP ride flow has higher priority. | Implement or polish in Sprint 3. |
-| More robust dispatcher fault-handling workflow | Requires stable scooter state and fault record model. | Complete operational workflow and verification in Sprint 3. |
-| Full user statistics and admin analytics | Data needs to accumulate from ride and operation records. | Add dashboard charts and statistics in Sprint 3. |
-| Final deployment documentation | Implementation still changing. | Complete deployment and release documentation in Sprint 3. |
+| API details and endpoint definitions | Backend design needed to be stabilised first. | Complete API documentation during Sprint 2. |
+| Runnable frontend prototype | Wireframes and framework direction were prioritised first. | Build rider, dispatcher and admin interface skeletons in Sprint 2. |
+| End-to-end rental flow | Requires backend database, authentication and scooter state management. | Implement as Sprint 2 core MVP feature. |
 
 ---
 
-## Sprint 2 Review Notes
+## Sprint 1 Review Notes
 
-Sprint 2 should be evaluated mainly by whether the team has moved from design to a working MVP. The most important evidence should include runnable frontend pages, successful backend API calls, database persistence, and a partial end-to-end demonstration from login to scooter query and ride operation. Any unfinished advanced functions should be explicitly carried into Sprint 3 instead of blocking the MVP review.
+Sprint 1 successfully established the product direction and team responsibilities. The key outcome is that the team now has a shared understanding of system actors, main features, tools, and design responsibilities. The next sprint should move from planning artefacts to working software, with priority on authentication, scooter map display, basic ride lifecycle, and administrator/dispatcher management functions.
