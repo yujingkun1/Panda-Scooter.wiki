@@ -38,6 +38,7 @@
 * [Requirement documentation](requirement)
 * [UML Diagrams](UML-Diagrams)
 * [Wireframes](Wireframes)
+* [Prototype image](Prototype image)
 
 ### 🔌 Development
 * [API Documentation for user](API-Documentation-user)
